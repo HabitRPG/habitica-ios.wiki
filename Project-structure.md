@@ -55,4 +55,6 @@ Those that have no description associated is because their names are self-explan
       * The login view controller, is linked to the login view (via storyboards) and depends on the LoginViewModel in order to accomplish most of it's tasks. Partially ported to an MVVM architecture.
     * LoginViewModel
       * Part of the MVVM architecture, manages the underlying model behind the login screen
-      * 
+
+
+(to be continued)
