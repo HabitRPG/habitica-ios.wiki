@@ -12,16 +12,4 @@ Currently considering:
 ## Restkit
 RestKit has been a source of crashes and is one of the highest priorities to replace.
 
-The alternatives considered are:
-* [Alamofire](https://github.com/Alamofire/Alamofire#uploading)
-  * Advantages
-    * Allows for more custom implementations and a better amount of control
-  * Disadvantages
-    * Provides no structure
-    * Allows request definitions to happen anywhere in the app instead of enforcing them inside a particular scope or class
-* [Moya](https://github.com/Moya/Moya)
-  * Advantages
-    * Provides a structure
-    * Has many plugins and extensions (supporting reactive programming as well as object mapping)
-  * Disadvantages
-    * Hard to be modular, most of the code will have to be stuck in a single class or have a lot more overhead when initially implementing the library
+Currently testing the new networking layer at this [fork](https://github.com/migue1s/habitica-ios/tree/feature/networking)
